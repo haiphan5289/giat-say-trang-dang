@@ -34,6 +34,7 @@
 - GTM Tags: `GA4 - Configuration`, `GA4 - Click Hotline`, `GA4 - Click Zalo`
 - GTM Triggers: `Click - Hotline` (`tel:`), `Click - Zalo` (`zalo.me`)
 - GTM Preview verified: `GA4 - Configuration` ✅, `GA4 - Click Hotline` ✅, `GA4 - Click Zalo` ✅ — data đang gửi lên GA4 thật
+- ⚠️ **2026-11-06 — `click_zalo` đã chết từ 2026-06-11:** commit `a780e2a "[Revenue] hide zalo"` gỡ nút Zalo khỏi toàn bộ site (đổi `StickyMobileCTA`/`FloatingCTA` sang nút Facebook), nên trigger `Click - Zalo` (khớp URL `zalo.me`) không còn gì để bắt — `click_zalo` = 0 vĩnh viễn, không phải lỗi GTM/GA4/Ads. Quyết định: gỡ `click_zalo` khỏi Key Event (GA4) + conversion goal (Google Ads) + pause tag/trigger trong GTM, vì nút Zalo không quay lại. `click_hotline` không bị ảnh hưởng — các link `tel:` vẫn render bình thường, nếu vẫn không lên conversion ở Ads thì cần kiểm tra GA4↔Ads linking cho account mới `993-709-7949` (account cũ `645-721-5152` đã đóng cùng thời điểm) và Key Event status trong GA4.
 
 ---
 

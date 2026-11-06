@@ -19,8 +19,8 @@
 | Blog | 20 bài (1000–2000 từ/bài) | 30/20 ✅ (2026-08-18) |
 | Google Maps Reviews | 20+ reviews thật | 20 ✅ |
 | Google Business Posts | 1–2 bài/tuần | 2 bài tuần 1 ✅ |
-| PageSpeed Mobile | > 90 điểm | 75 🟡 production (LCP 5.7s, 2026-09-19) → 92 ✅ bản build local sau khi sửa hero, chờ deploy đo lại |
-| PageSpeed Desktop | > 90 điểm | 99 ✅ (2026-09-19); 100 sau khi sửa |
+| PageSpeed Mobile | > 90 điểm | 94 ✅ production (LCP 2.2s, TBT 110ms, CLS 0 — 2026-10-09, Lighthouse CLI chạy máy local, chưa đối chiếu pagespeed.web.dev); trước khi sửa hero: 75 (LCP 5.7s, 2026-09-19) |
+| PageSpeed Desktop | > 90 điểm | 98 ✅ production (LCP 1.0s — 2026-10-09, Lighthouse CLI); A11y / Best Practices / SEO đều 100 |
 
 ---
 
@@ -33,7 +33,7 @@
 - [x] Deploy lên Vercel (reviewCount: 20) ✅ — đã có trong code, đã push main
 - [x] Thêm Negative Keywords vào Google Ads ✅ 2026-06-17 — 13 từ khóa (list "Giặt-sấy")
 - [ ] Liên hệ Google Support — fix Map ad 404 (script: docs/google-ads-map-404-issue.md)
-- [ ] ⏸ Đăng ký hộ kinh doanh cá thể — user chủ động hoãn; deadline xác minh Google Ads mới: 11/10/2026
+- [x] Xác minh Google Ads ✅ (user xác nhận 2026-10-26, trước hạn 22/10/2026)
 - [x] Viết blog — 30 bài đã có trong `data/news.ts` ✅ 2026-08-18
 
 ---
@@ -102,7 +102,7 @@
 - [x] Deploy changes lên Vercel (reviewCount: 20) ✅ — đã push main 2026-06-17
 - [ ] Negative Keywords trong Google Ads 🔴
 - [ ] Liên hệ Google Support — Map ad 404 (script: docs/google-ads-map-404-issue.md)
-- [ ] Đăng ký hộ kinh doanh cá thể — deadline Google Ads xác minh: 17/7/2026
+- [x] Xác minh Google Ads ✅ 2026-10-26
 - [x] Blog content — 30/20 bài ✅ 2026-08-18
 
 # SEO Audit Notes — Giặt Sấy 24h Gò Vấp

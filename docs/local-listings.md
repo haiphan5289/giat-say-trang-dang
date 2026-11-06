@@ -22,7 +22,8 @@
 | Google Business Profile | https://business.google.com | ✅ Verified — nguồn gốc, Bing tự sync theo |
 | Bing Places | https://www.bingplaces.com | ✅ Import từ Google, đã xác minh, chờ publish 7–12 ngày, sync hàng tuần |
 | Apple Business | https://business.apple.com | 🟡 Đang claim địa điểm "Giặt sấy Gò Vấp" (account freelancerios0502@gmail.com) |
-| Facebook page / Zalo OA | — | ⬜ Chưa thêm link website |
+| Facebook page | https://www.facebook.com/profile.php?id=61551799042694 | 🟡 (9/10) Đã có link website + SĐT đúng; 16 followers; bài gần nhất 19/6. Cần sửa địa chỉ "kế bên số 1, đường số 8…" → khớp NAP, kiểm tra giờ mở cửa 09:00–20:00 |
+| Zalo OA | — | ⬜ Chưa thêm link website |
 
 ## ⏳ Việc cần làm lại SAU KHI SỬA DNS (website vào được)
 
@@ -35,8 +36,25 @@ Apple báo *"The website has a domain that cannot be resolved"* vì DNS Mắt B�
    - Method 1: **Domain Validation** — Apple cho 1 TXT record → thêm vào Vercel → Domains → giatsay24hgovap.com → DNS Records
    - Method 2: **Utility Bill** (hoá đơn điện/nước/internet ghi địa chỉ Số 1 Đường Số 8) hoặc **Lease or Property Agreement**
    - (Business ID / Business Licence / Tax Document: chưa có — cần đăng ký hộ kinh doanh)
-4. **Search Console:** Request Indexing ~10 URL/ngày (5 trang dịch vụ → 6 trang phường → blog), gửi lại `sitemap.xml`
+4. **Search Console:** Request Indexing ~10 URL/ngày (5 trang dịch vụ → 6 trang phường → blog), gửi lại `sitemap.xml` — 🟡 đã gửi 21/44 URL, xem mục "Search Console — Request Indexing" bên dưới
 5. **Facebook / Zalo OA:** thêm link website vào phần giới thiệu
+
+## Search Console — Request Indexing (ghi nhận 2026-10-09)
+
+Website đã vào lại được (nameserver vẫn ở Mắt Bão). Đã gửi Request Indexing **21/44 URL** trong sitemap:
+
+- ✅ 5 trang dịch vụ: `/giat-say-go-vap`, `/giat-giay-go-vap`, `/giat-chan-men-go-vap`, `/giat-ui-tan-noi-go-vap`, `/giat-gau-bong-go-vap`
+- ✅ 6 trang phường: `thong-tay-hoi`, `phuong-go-vap`, `hanh-thong`, `an-nhon`, `an-hoi-dong`, `an-hoi-tay`
+- ✅ `/tin-tuc` + 9 bài blog: `gia-giat-say-theo-kg-go-vap-2026`, `giat-do-mua-mua-o-chung-cu-khong-co-ban-cong`, `gia-giat-chan-men-hien-nay-o-go-vap`, `giat-ui-tan-noi-go-vap`, `giat-ui-tan-noi-co-dat-hon-tu-giat-khong`, `bao-lau-nen-giat-chan-men-mot-lan`, `giay-trang-bi-o-vang-phai-lam-sao`, `tai-sao-quan-ao-van-co-mui-sau-khi-giat`, `bao-lau-nen-giat-gau-bong-mot-lan`
+
+Không gửi lại các URL trên (gửi lặp không nhanh hơn). Còn lại 23 URL — kiểm tra URL trước, chỉ gửi nếu báo "URL không nằm trên Google":
+
+- [x] Trang chủ `https://www.giatsay24hgovap.com` — đã có trên Google (kiểm tra 2026-10-26, đoạn trích đánh giá hợp lệ), không cần gửi
+- 2026-10-26: Search Console báo 22 bài blog bên dưới ở trạng thái "Đã phát hiện thấy – hiện chưa được lập chỉ mục" (Google chưa thu thập lần nào) → gửi tay ~8 bài/ngày
+- ✅ 2026-10-26 đã gửi 7 bài: `co-nen-giat-giay-bang-may-giat-khong`, `cach-xu-ly-chan-bi-moc`, `khu-mui-chan-mua-mua`, `cach-phoi-do-mua-mua-nhanh-kho`, `dau-hieu-chan-men-can-thay-moi`, `cach-khu-mui-hoi-giay-the-thao`, `quy-trinh-dong-goi-do-sau-khi-giat-ui-tan-noi` — còn 15 bài
+- [ ] 22 bài blog `/tin-tuc/…`: `bi-quyet-giat-quan-ao-ben-mau`, `tai-sao-can-giat-chan-men-dinh-ky`, `dich-vu-giat-say-theo-yeu-cau`, `co-nen-giat-giay-bang-may-giat-khong`, `cach-phan-loai-quan-ao-truoc-khi-giat`, `khu-mui-chan-mua-mua`, `cach-xu-ly-chan-bi-moc`, `giat-chan-long-cuu-dung-cach`, `cach-bao-quan-giay-sau-khi-giat`, `cach-phoi-do-mua-mua-nhanh-kho`, `y-nghia-ky-hieu-giat-tren-nhan-quan-ao`, `quan-ao-bi-phai-mau-khi-giat`, `cach-ve-sinh-gau-bong-tai-nha-an-toan-cho-be`, `chan-ga-goi-nem-nen-giat-cung-luc-hay-rieng`, `dau-hieu-chan-men-can-thay-moi`, `cach-khu-mui-hoi-giay-the-thao`, `ve-sinh-giay-da-dung-cach-khong-can-giat-nuoc`, `dong-phuc-hoc-sinh-giat-sao-cho-trang-ben`, `giat-do-the-thao-do-tap-gym-dung-cach`, `cach-giat-khan-tam-khong-bi-cung`, `rut-ngan-thoi-gian-giat-do-cuoi-tuan`, `quy-trinh-dong-goi-do-sau-khi-giat-ui-tan-noi`
+- [x] `sitemap.xml` — đã gửi 3/9/2026, Google đọc lần cuối 5/10/2026, Thành công, 44 trang (kiểm tra 2026-10-26). Không cần gửi lại trừ khi thêm trang mới
+- [ ] Sau 3–7 ngày: xem **Lập chỉ mục → Trang**, trang nào "Đã thu thập dữ liệu – hiện chưa lập chỉ mục" thì cần sửa nội dung
 
 ## Apple Business — tạm gác (2026-10-02)
 
