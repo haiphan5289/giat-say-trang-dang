@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Phone, ChevronUp } from "lucide-react";
+import { pushGtmEvent } from "@/lib/gtm";
 
 function FacebookIcon({ size = 22 }: { size?: number }) {
   return (
@@ -33,6 +34,7 @@ export default function FloatingCTA() {
         href="https://www.facebook.com/profile.php?id=61551799042694"
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => pushGtmEvent("click_facebook")}
         className="group w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 rounded-2xl flex items-center justify-center shadow-lg shadow-blue-500/30 transition-all hover:scale-110 relative"
         aria-label="Facebook"
       >

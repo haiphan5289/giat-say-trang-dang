@@ -4,10 +4,13 @@ import { useState, useEffect } from "react";
 import { Phone } from "lucide-react";
 import { BUSINESS } from "@/config/business";
 import CTAButton from "@/components/ui/CTAButton";
+import { pushGtmEvent } from "@/lib/gtm";
 
 const FB_PAGE_ID = "61551799042694";
 
 function openFacebook() {
+  pushGtmEvent("click_facebook");
+
   let timer: ReturnType<typeof setTimeout>;
 
   const onHidden = () => {
