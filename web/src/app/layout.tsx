@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Giặt Sấy 24h Gò Vấp",
   },
   description:
-    "Giặt sạch · Sấy thơm · Giao tận nhà Gò Vấp. Từ 13.000đ/kg — lấy tận nhà. Chăn mền, giày, quần áo. Mở cửa 9h–20h mỗi ngày.",
+    "⭐5.0 (20 đánh giá) – Giặt sấy Gò Vấp sạch sâu, thơm lâu, lấy đồ trong 30–60 phút. Chăn mền, giày, quần áo, gấu bông. Từ 13.000đ/kg, giao tận nhà. Gọi 0938 432 178.",
   keywords: ["giặt sấy 24h gò vấp", "giặt sấy gần đây", "giặt sạch gò vấp", "giặt nhanh khử mùi hcm", "giặt ủi tận nơi gò vấp", "giặt nệm sofa tại nhà", "giặt giày gò vấp"],
   alternates: { canonical: "https://www.giatsay24hgovap.com" },
   twitter: {
