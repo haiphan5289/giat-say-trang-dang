@@ -11,12 +11,12 @@ import SectionHeader from "@/components/ui/SectionHeader";
 export const metadata: Metadata = {
   title: "Giặt Giày Gò Vấp - Vệ Sinh Sneaker · Giày Da · Giao Tận Nơi",
   description:
-    "Dịch vụ giặt giày chuyên nghiệp tại Gò Vấp. Vệ sinh sneaker, giày da, giày vải. Phục hồi màu sắc, khử mùi. Từ 50.000đ/đôi. Hotline: 0938 432 178.",
+    "Dịch vụ giặt giày cơ bản tại Gò Vấp. Vệ sinh sneaker, giày da, giày vải. Làm sạch bề mặt, khử mùi nhẹ. Từ 50.000đ/đôi. Hotline: 0938 432 178.",
   keywords: ["giặt giày gò vấp", "vệ sinh giày gò vấp", "giặt sneaker gò vấp", "vệ sinh giày da gò vấp"],
   alternates: { canonical: "https://www.giatsay24hgovap.com/giat-giay-go-vap" },
   openGraph: {
     title: "Giặt Giày Gò Vấp - Vệ Sinh Sneaker · Giày Da · Giao Tận Nơi",
-    description: "Giặt giày chuyên nghiệp tại Gò Vấp. Từ 50.000đ/đôi. Giao nhận tận nơi.",
+    description: "Giặt giày sạch sẽ tại Gò Vấp. Từ 50.000đ/đôi. Giao nhận tận nơi.",
     url: "https://www.giatsay24hgovap.com/giat-giay-go-vap",
     siteName: "Giặt Sấy 24h Gò Vấp",
     images: [{ url: "/images/shop-front-1.jpg", width: 815, height: 1200, alt: "Giặt Giày Gò Vấp" }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Giặt Giày Gò Vấp - Vệ Sinh Sneaker · Giày Da · Giao Tận Nơi",
-    description: "Giặt giày chuyên nghiệp tại Gò Vấp. Từ 50.000đ/đôi. Giao nhận tận nơi.",
+    description: "Giặt giày sạch sẽ tại Gò Vấp. Từ 50.000đ/đôi. Giao nhận tận nơi.",
   },
 };
 
@@ -39,11 +39,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: "Giặt giày giá bao nhiêu?",
-    a: "Giặt giày thường từ 50.000đ/đôi. Giày trắng, sneaker cao cấp hoặc giày da có thể có giá khác — chúng tôi báo giá trước khi thực hiện. Gọi 0938 432 178 để nhận báo giá.",
+    a: "Giặt giày cơ bản từ 50.000đ/đôi, tùy kích cỡ và mức độ bẩn có thể chênh lệch nhẹ — chúng tôi báo giá trước khi thực hiện. Gọi 0938 432 178 để nhận báo giá.",
   },
   {
     q: "Có phục hồi màu giày trắng bị ố không?",
-    a: "Có. Chúng tôi sử dụng dung dịch chuyên dụng để phục hồi màu trắng cho sneaker, xử lý vết ố vàng và đen. Kết quả phụ thuộc vào mức độ hư hỏng ban đầu.",
+    a: "Dịch vụ của chúng tôi là giặt cơ bản — làm sạch bề mặt và khử mùi nhẹ, chưa có xử lý tẩy/phục hồi màu chuyên sâu. Với giày ố nhẹ, giày sẽ sạch hơn rõ rệt, nhưng không cam kết trắng như mới với vết ố lâu ngày.",
   },
   {
     q: "Giày có bị co rút hay hỏng không?",
@@ -62,16 +62,16 @@ const faqJsonLd = {
 };
 
 const shoeTypes = [
-  { icon: "👟", name: "Sneaker & Thể Thao", desc: "Nike, Adidas, Vans, Converse — làm sạch đế, vải, dây" },
-  { icon: "👠", name: "Giày Da", desc: "Vệ sinh và dưỡng da, giữ độ bóng và mềm mại" },
-  { icon: "👟", name: "Giày Vải & Canvas", desc: "Xử lý vết bẩn sâu, khử mùi, làm trắng đế" },
+  { icon: "👟", name: "Sneaker & Thể Thao", desc: "Nike, Adidas, Vans, Converse — giặt sạch đế, vải, dây" },
+  { icon: "👠", name: "Giày Da", desc: "Vệ sinh bề mặt nhẹ nhàng, giữ form giày" },
+  { icon: "👟", name: "Giày Vải & Canvas", desc: "Giặt sạch, khử mùi nhẹ" },
   { icon: "👡", name: "Giày Cao Gót", desc: "Vệ sinh phần mũi, đế và quai, an toàn cho các chất liệu mỏng" },
 ];
 
 const steps = [
   { n: "01", title: "Đặt Lịch", desc: "Gọi hotline, cho biết loại giày và mức độ bẩn." },
   { n: "02", title: "Lấy Giày Tận Nơi", desc: "Nhân viên đến lấy, kiểm tra và báo giá tại chỗ." },
-  { n: "03", title: "Vệ Sinh Chuyên Sâu", desc: "Làm sạch từng bộ phận, khử mùi, sấy đúng nhiệt độ." },
+  { n: "03", title: "Giặt Sạch", desc: "Làm sạch bề mặt, khử mùi nhẹ, sấy đúng nhiệt độ." },
   { n: "04", title: "Giao Về Tận Tay", desc: "Giày sạch, thơm, đóng gói cẩn thận, giao đúng hẹn." },
 ];
 
@@ -101,7 +101,7 @@ export default function GiatGiayGoVapPage() {
             </Link>
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-indigo-200 font-medium mb-6">
               <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-              Vệ sinh giày chuyên nghiệp
+              Giặt giày cơ bản, sạch sẽ
             </div>
           </FadeIn>
           <FadeIn direction="up" delay={0.15}>
@@ -110,10 +110,10 @@ export default function GiatGiayGoVapPage() {
               <span className="shimmer-text">Sạch Từng Sợi Vải</span>
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed mb-8 max-w-2xl">
-              Dịch vụ vệ sinh giày chuyên nghiệp tại Gò Vấp. Phục hồi màu trắng, khử mùi, làm sạch đế và dây. Sneaker, giày da, giày vải đều nhận. Từ <strong className="text-white">50.000đ/đôi</strong>.
+              Dịch vụ giặt giày cơ bản tại Gò Vấp. Làm sạch bề mặt, khử mùi nhẹ, giặt đế và dây. Sneaker, giày da, giày vải đều nhận. Từ <strong className="text-white">50.000đ/đôi</strong>.
             </p>
             <ul className="space-y-2 mb-10">
-              {["Kiểm tra chất liệu trước khi vệ sinh", "Phục hồi màu trắng sneaker bị ố", "Sấy đúng nhiệt độ, không biến dạng"].map((p) => (
+              {["Kiểm tra chất liệu trước khi vệ sinh", "Giặt sạch bề mặt, khử mùi nhẹ nhàng", "Sấy đúng nhiệt độ, không biến dạng"].map((p) => (
                 <li key={p} className="flex items-center gap-2.5 text-sm text-slate-300">
                   <CheckCircle size={16} className="text-green-400 shrink-0" />
                   {p}
@@ -156,11 +156,10 @@ export default function GiatGiayGoVapPage() {
       <section className="py-16 bg-slate-50">
         <div className="max-w-4xl mx-auto px-6">
           <SectionHeader label="Bảng giá" title="Bảng Giá Giặt Giày" wrapperClass="mb-10" />
-          <div className="grid sm:grid-cols-3 gap-4 mb-8">
+          <div className="grid sm:grid-cols-2 gap-4 mb-8 max-w-xl mx-auto">
             {[
-              { type: "Giặt Cơ Bản", price: "Từ 50.000đ", desc: "Làm sạch bề mặt, khử mùi nhẹ" },
-              { type: "Giặt Chuyên Sâu", price: "Từ 80.000đ", desc: "Tẩy vết bẩn sâu, phục hồi màu", popular: true },
-              { type: "Giày Da & Cao Cấp", price: "Liên hệ", desc: "Báo giá theo tình trạng thực tế" },
+              { type: "Giặt Cơ Bản", price: "Từ 50.000đ", desc: "Làm sạch bề mặt, khử mùi nhẹ", popular: true },
+              { type: "Giày Bẩn Nặng / Đặc Biệt", price: "Liên hệ", desc: "Báo giá theo tình trạng thực tế" },
             ].map((item) => (
               <div key={item.type} className={`relative rounded-2xl border p-5 text-center transition-all duration-300 hover:-translate-y-1.5 ${
                 item.popular
